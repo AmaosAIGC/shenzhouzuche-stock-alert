@@ -1,0 +1,17 @@
+# 凭据与运行时产物，绝不要提交
+.env
+*.log
+last_alert.json
+cron.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
